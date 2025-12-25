@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+<!--        <item-->
+<!--            android:id="@+id/nav_search"-->
+<!--            android:icon="@drawable/btn_1"-->
+<!--            android:title="Tìm kiếm" />-->
+
+        <item
+            android:id="@+id/nav_wishlist"
+            android:icon="@drawable/btn_2"
+            android:title="Yêu thích" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/btn_3"
+            android:title="Cài đặt" />
+
+        <item
+            android:id="@+id/nav_account"
+            android:icon="@drawable/btn_4"
+            android:title="Tài khoản" />
+    </group>
+</menu>
